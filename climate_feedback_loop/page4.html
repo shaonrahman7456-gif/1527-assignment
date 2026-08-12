@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Oceanic Conveyor Belt | Climate Feedback Lab</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="4">
+<header class="topbar">
+  <a href="index.html" class="brand" style="text-decoration:none">CLIMATE LAB<small>SCIENCE MUSEUM · FEEDBACK LOOP</small></a>
+  <div class="progress"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="page-no">4 / 7</span></div>
+</header>
+<div class="toast"></div>
+<div class="timeline" style="width:min(720px,86vw);margin:0 auto;padding-top:4px">
+  <div class="active">ORIENT</div><div>OBSERVE</div><div>CONNECT</div><div>SIMULATE</div><div>REFLECT</div>
+</div>
+
+<main class="container">
+  <div class="eyebrow">03 · OCEANIC CONVEYOR BELT</div>
+  <h2>Follow the global current</h2>
+  <p class="lead">Drag the speed control. See how the circulation visualization responds.</p>
+  <section class="card" style="margin-top:28px">
+    <div class="ocean" style="height:420px">
+      <div class="current c1"></div><div class="current c2"></div><div class="current c3"></div>
+      <div style="position:absolute;top:20px;left:22px" class="badge">SURFACE FLOW →</div>
+      <div style="position:absolute;bottom:20px;right:22px" class="badge">DEEP RETURN ←</div>
+    </div>
+    <div class="grid" style="margin-top:20px">
+      <div class="col-8">
+        <input id="currentSlider" type="range" min="20" max="100" value="75">
+        <div class="range-row"><span>Slow</span><span>Moderate</span><span>Fast</span></div>
+      </div>
+      <div class="card col-4">
+        <div class="kpi" id="currentSpeed">75%</div>
+        <div class="kpi-label">circulation speed</div>
+        <p id="conveyorStatus" class="muted">Active</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="nav">
+  <a class="btn secondary" href="page3.html">← Previous</a>
+  <div class="nav-center">INTERACTIVE CLIMATE LAB · TOUCH TO EXPLORE</div>
+  <a class="btn primary" href="page5.html">Next →</a>
+</footer><script src="js/script.js"></script></body></html>

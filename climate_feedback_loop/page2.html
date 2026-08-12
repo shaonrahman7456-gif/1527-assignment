@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Melting Ice Simulator | Climate Feedback Lab</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="2">
+<header class="topbar">
+  <a href="index.html" class="brand" style="text-decoration:none">CLIMATE LAB<small>SCIENCE MUSEUM · FEEDBACK LOOP</small></a>
+  <div class="progress"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="page-no">2 / 7</span></div>
+</header>
+<div class="toast"></div>
+<div class="timeline" style="width:min(720px,86vw);margin:0 auto;padding-top:4px">
+  <div class="active">ORIENT</div><div>OBSERVE</div><div>CONNECT</div><div>SIMULATE</div><div>REFLECT</div>
+</div>
+
+<main class="container">
+  <div class="eyebrow">01 · ICE SHEET SIMULATOR</div>
+  <h2>What happens when Earth warms?</h2>
+  <p class="lead">Move the temperature control and watch the ice response. This is a conceptual museum visualization, not a forecast.</p>
+  <div class="grid" style="margin-top:28px">
+    <section class="card col-7">
+      <div class="ice" id="iceBlock"><div class="melt-water" id="meltEffect"></div></div>
+      <div class="actions">
+        <span class="badge">ICE MASS</span>
+        <span class="badge">SEA LEVEL RESPONSE</span>
+      </div>
+    </section>
+    <section class="card col-5">
+      <div class="kpi" id="tempOut">0°C</div>
+      <p class="muted">Global temperature anomaly</p>
+      <input id="tempSlider" type="range" min="-2" max="5" value="0" step=".1">
+      <div class="range-row"><span>-2°C</span><span>0°C</span><span>+5°C</span></div>
+      <div class="grid" style="margin-top:28px">
+        <div class="card col-6"><div class="kpi" id="meltPercent">0%</div><div class="kpi-label">relative melt</div></div>
+        <div class="card col-6"><div class="kpi" id="seaLevel">0.0 mm</div><div class="kpi-label">illustrative rise</div></div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="nav">
+  <a class="btn secondary" href="index.html">← Previous</a>
+  <div class="nav-center">INTERACTIVE CLIMATE LAB · TOUCH TO EXPLORE</div>
+  <a class="btn primary" href="page3.html">Next →</a>
+</footer><script src="js/script.js"></script></body></html>
